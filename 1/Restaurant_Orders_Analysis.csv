@@ -1,0 +1,33 @@
+OrderID,OrderDate,Meal,Category,Channel,Quantity,UnitPrice,Rating,DeliveryMinutes,PaymentMethod,Branch
+301,2024-03-01,Burger,Fast Food,Delivery,2,8.5,4.6,32,App,Nasr City
+302,2024-03-01,Pizza,Italian,Dine-in,1,12.0,4.8,0,Card,Maadi
+303,2024-03-02,Pasta,Italian,Delivery,1,10.5,4.1,45,App,Maadi
+304,2024-03-02,Salad,Healthy,Takeaway,2,6.0,4.4,12,Cash,Nasr City
+305,2024-03-03,Burger,Fast Food,Dine-in,3,8.5,4.7,0,Card,Heliopolis
+306,2024-03-03,Sushi,Asian,Delivery,1,16.0,4.9,38,App,Zamalek
+307,2024-03-04,Pizza,Italian,Delivery,2,12.0,4.3,41,App,Maadi
+308,2024-03-04,Sushi,Asian,Delivery,2,16.0,4.2,47,Cash,Alex
+309,2024-03-05,Noodles,Asian,Dine-in,1,11.0,4.9,0,Cash,Zamalek
+310,2024-03-05,Salad,Healthy,Dine-in,1,6.0,Missing,0,Card,Maadi
+311,2024-03-05,Salad,Healthy,Delivery,1,6.0,3.8,47,App,Nasr City
+312,2024-03-05,Pasta,Italian,Dine-in,1,10.5,Missing,0,App,Mansoura
+313,2024-03-06,Burger,Fast Food,Delivery,1,8.5,4.5,36,Card,Heliopolis
+314,2024-03-07,Salad,Healthy,Delivery,2,6.0,3.8,28,Cash,Maadi
+315,2024-03-08,Pizza,Italian,Delivery,3,12.0,4.0,38,Cash,Nasr City
+316,2024-03-09,Sushi,Asian,Delivery,1,16.0,4.0,52,App,Alex
+317,2024-03-09,Tacos,Mexican,Delivery,1,9.0,4.1,32,Cash,Heliopolis
+318,2024-03-09,Noodles,Asian,Dine-in,2,11.0,Missing,0,Card,Nasr City
+319,2024-03-10,Burger,Fast Food,Dine-in,1,8.5,Missing,0,Card,Alex
+320,2024-03-11,Noodles,Asian,Delivery,2,11.0,5.0,27,App,Maadi
+321,2024-03-11,Shawarma,Middle Eastern,Delivery,2,7.5,3.5,37,Cash,Nasr City
+322,2024-03-11,Noodles,Asian,Dine-in,1,11.0,4.3,0,Cash,Alex
+323,2024-03-11,Pasta,Italian,Dine-in,3,10.5,3.9,0,Cash,Zamalek
+324,2024-03-12,Salad,Healthy,Delivery,3,6.0,3.7,49,Card,Nasr City
+325,2024-03-12,Pasta,Italian,Delivery,2,10.5,3.5,32,Card,Mansoura
+326,2024-03-12,Pasta,Italian,Delivery,1,10.5,3.8,48,App,Nasr City
+327,2024-03-12,Pizza,Italian,Takeaway,1,12.0,4.0,10,App,Heliopolis
+328,2024-03-13,Pizza,Italian,Delivery,1,12.0,4.5,54,Cash,Zamalek
+329,2024-03-14,Shawarma,Middle Eastern,Delivery,2,7.5,3.9,30,Card,Zamalek
+330,2024-03-15,Shawarma,Middle Eastern,Dine-in,1,7.5,4.0,0,Cash,Alex
+331,2024-03-16,Salad,Healthy,Dine-in,1,6.0,3.8,0,App,Zamalek
+332,2024-03-17,Noodles,Asian,Delivery,3,11.0,4.0,49,Cash,Mansoura
